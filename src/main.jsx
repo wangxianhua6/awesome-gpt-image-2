@@ -158,6 +158,18 @@ const templateCards = [
     zh: ['品牌触点视觉板', '生成包装、社媒、网页和展示场景里的品牌触点板。']
   },
   {
+    anchor: 'tpl-brand',
+    cover: '/images/case386.jpg',
+    en: ['Brand Envelope Product Ad', 'Product hero shots wrapped in a consistent brand world and signature elements.'],
+    zh: ['品牌包络产品广告', '将产品置入统一品牌世界，叠加品牌签名元素生成广告图。']
+  },
+  {
+    anchor: 'tpl-brand',
+    cover: '/images/case379.jpg',
+    en: ['Brand Persona Comic Infographic', 'Character-driven comic panels that visualize brand personality traits.'],
+    zh: ['品牌人格漫画信息图', '用漫画面板呈现品牌人格特质的可视化信息图。']
+  },
+  {
     anchor: 'tpl-architecture',
     cover: '/images/case331.png',
     en: ['Architecture & Space', 'Interior, exterior, city, map, and spatial concept visuals.'],
